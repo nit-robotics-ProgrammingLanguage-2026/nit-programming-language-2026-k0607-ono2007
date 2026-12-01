@@ -8,7 +8,7 @@ int main(void)
     scanf("%d", &n);
     /* TODO: 課題0607 */
     if (n < 0){
-        printf("NG");
+        printf("NG\n");
         return 0;
     }
     int count = 0
