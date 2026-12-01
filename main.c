@@ -11,7 +11,7 @@ int main(void)
         printf("NG\n");
         return 0;
     }
-    int count = 0
+    int count = 0;
 
     for(int i =0;i <= 50; i++){
         for (int j= 0;j <= 50; j++){
@@ -20,6 +20,6 @@ int main(void)
             }
         }
     }
-    printf("%d",count)
+    printf("%d",count);
     return 0;
 }
